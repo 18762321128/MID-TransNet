@@ -1,0 +1,12 @@
+# USODID optical-domain dataset in YOLO detection format.
+# Update "path" to the local optical subset root before training or evaluation.
+
+path: /path/to/USODID/optical
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: crack
+  1: spalling
+  2: hole

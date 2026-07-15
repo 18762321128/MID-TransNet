@@ -1,0 +1,12 @@
+# USODID sonar-domain dataset in YOLO detection format.
+# Update "path" to the local sonar subset root before training.
+
+path: /path/to/USODID/sonar
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: crack
+  1: spalling
+  2: hole
